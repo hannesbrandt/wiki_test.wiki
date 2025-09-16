@@ -68,8 +68,8 @@ Für weitere Informationen empfehlen wir den
 
    wird zu
 
-   1. Erster Schritt
-   2. Zweiter Schritt
+1. Erster Schritt
+2. Zweiter Schritt
 
 - Um Wörter hervorzuheben, zum Beispiel Code oder Felder auf einer Webseite,
   kann das Wort mit `` ` `` eingeklammert werden.
