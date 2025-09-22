@@ -11,7 +11,7 @@ Um zum Wiki beizutragen muss einmalig das Setup durchgeführt werden, bevor man 
 
 ## Einen Beitrag erstellen
 
-1. Melden Sie sich bei Github an und öffnen Sie ihren Fork des Daten-Repository.
+1. Melden Sie sich bei Github an und öffnen Sie Ihren Fork des Daten-Repository.
 
 2. Drücken Sie auf `Sync fork`, um sicherzustellen, dass Sie mit der neuesten
    Version des Wikis arbeiten.
