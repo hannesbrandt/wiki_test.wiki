@@ -22,7 +22,7 @@ aktualisieren können.
 
 ## Linux
 
-- Um die runtergeladene Datei ausführbar zu machen können sie alternativ über
+- Um die runtergeladene Datei ausführbar zu machen können Sie alternativ über
   die Kommandozeile arbeiten.
 
       chmod +x arduino-ide_2.3.6_Linux_64bit.AppImage
@@ -71,7 +71,7 @@ aktualisieren können.
           delay(2000); /* Warte 2 Sekunden (2000ms) bevor das Programm beendet wird.*/
         }
 
-4. Drücken sie nun auf `Upload`.
+4. Drücken Sie nun auf `Upload`.
    Am unteren Ende der IDE sollte sich ein Fenster mit der Überschrift
    `Output` öffnen.
    Des Weiteren sollte ein Popup-Window über den Erfolg des Uploads berichten.
