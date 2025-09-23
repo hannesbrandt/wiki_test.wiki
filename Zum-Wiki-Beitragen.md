@@ -1,7 +1,7 @@
 Für das Algorithmische Mathematik I Wiki verwenden wir Github.
 Um zum Wiki beizutragen muss einmalig das Setup durchgeführt werden, bevor man zu einzelnen Beiträgen übergehen kann.
 
-## Setup
+# Setup
 
 1. Erstellen Sie einen kostenlosen [Github Account](https://github.com/signup).
 
@@ -9,7 +9,7 @@ Um zum Wiki beizutragen muss einmalig das Setup durchgeführt werden, bevor man 
    Erstellen Sie von diesem Repository einen eigenen [Fork](https://github.com/hannesbrandt/wiki_test_raw/fork).
    Falls nicht bereits automatisch geschehen, tragen Sie als Owner den eigenen Github-Account ein.
 
-## Einen Beitrag erstellen
+# Einen Beitrag erstellen
 
 1. Melden Sie sich bei Github an und öffnen Sie Ihren Fork des Daten-Repository.
 
@@ -49,7 +49,7 @@ Um zum Wiki beizutragen muss einmalig das Setup durchgeführt werden, bevor man 
     Sobald alle Fragen geklärt sind werden die Änderungen bald in das Wiki
     eingebunden.
 
-## Markdown
+# Markdown
 
 Markdown ist eine Sprache, die einfache Textformattierung ermöglicht.
 Im Folgenden listen wir die wichtigsten Funktionalitäten auf, orientieren Sie
