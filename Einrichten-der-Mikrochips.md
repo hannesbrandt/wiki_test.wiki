@@ -11,7 +11,7 @@ Hinweise auf. Falls Ihr Problem nicht von den Hinweisen abgedeckt ist, wenden
 Sie sich in Ihrem nächsten Programmiertutorium an Ihren Tutor oder suchen
 Sie selbstständig nach Lösungen.
 Geben Sie uns gerne Bescheid (per Mail, über den Tutor oder über
-[Github](Zum-Wiki-Beitragen.md)), damit wir die Hinweis-Sektion entsprechend
+[Github](Zum-Wiki-Beitragen)), damit wir die Hinweis-Sektion entsprechend
 aktualisieren können.
 
 ## Windows
