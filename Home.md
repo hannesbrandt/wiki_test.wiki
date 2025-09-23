@@ -1,5 +1,6 @@
-Welcome to the wiki_test wiki!
+Willkommen im Wiki der Algorithmischen Mathematik I!
 
-This is a wiki edit added using a PR!
+Hier werden hilfreiche Informationen rund um den Programmierteil der Vorlesung
+[gesammelt](Zum-Wiki-Beitragen.md). Insbesondere geht es dabei um die
+[Einrichtung](Einrichten-der-Mikrochips.md) und Nutzung von Mikrochips.
 
-This is a wiki edit done in the Github interface
